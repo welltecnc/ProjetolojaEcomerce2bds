@@ -13,7 +13,7 @@ builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationSc
 
 // INJEÇÃO DE DEPENDENCIA
 builder.Services.AddScoped<IUsuarioRepositorio, UsuarioRepositorio>();
-
+builder.Services.AddScoped<IProdutoRepositorio, ProdutoRepositorio>();
 
 
 // Add services to the container.
